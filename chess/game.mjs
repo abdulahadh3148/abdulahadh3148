@@ -121,20 +121,18 @@ export function renderSection(state, chess = loadBoard(state)) {
     '',
     'Play a full game as White. Everyone shares the same board, and the computer plays Black.',
     '',
-    '<img src="./assets/profile-chess.svg?v=' + revision(state) + '" width="440" alt="Chessboard. ' +
-      status(chess) + (lastMoves ? '. Latest moves ' + lastMoves : '. Starting position') + '" />',
+    '<a href="#choose-a-move"><img src="./assets/profile-chess.svg?v=' + revision(state) +
+      '" width="440" alt="Chessboard. ' + status(chess) +
+      (lastMoves ? '. Latest moves ' + lastMoves : '. Starting position') + '. Jump to move controls." /></a>',
     '',
     '**' + status(chess) + '**' + (lastMoves ? ' · Latest moves ' + lastMoves : ' · Opening position'),
     '',
+    '#### Choose a move',
+    '',
     ...(chess.isGameOver() ? ['[Start a new game](' + moveLink(state, 'new') + ')'] : [
-      'Choose a move, submit the prefilled GitHub issue, then refresh this profile after the computer replies.',
-      '',
-      '<details open>',
-      '<summary><strong>Choose a legal move</strong></summary>',
+      'Tap a move below and submit the prefilled GitHub issue. Refresh this profile after the computer replies.',
       '',
       ...turns,
-      '',
-      '</details>',
     ]),
     '',
     endMarker,
