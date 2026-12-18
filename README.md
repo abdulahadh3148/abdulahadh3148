@@ -19,14 +19,13 @@
 
 Play a full game as White. Everyone shares the same board, and the computer plays Black.
 
-<img src="./assets/profile-chess.svg?v=1788f993b4772e35" width="440" alt="Chessboard. White to move. Starting position" />
+<a href="#choose-a-move"><img src="./assets/profile-chess.svg?v=1788f993b4772e35" width="440" alt="Chessboard. White to move. Starting position. Jump to move controls." /></a>
 
 **White to move** · Opening position
 
-Choose a move, submit the prefilled GitHub issue, then refresh this profile after the computer replies.
+#### Choose a move
 
-<details open>
-<summary><strong>Choose a legal move</strong></summary>
+Tap a move below and submit the prefilled GitHub issue. Refresh this profile after the computer replies.
 
 - **Pawn a2** · [a3](https://github.com/abdulahadh3148/abdulahadh3148/issues/new?title=README%20Chess%201788f993b4772e35%20a2a3&body=Submit%20this%20move%20for%20the%20shared%20chessboard%20on%20Abdul%E2%80%99s%20GitHub%20profile.%20The%20board%20updates%20after%20GitHub%20Actions%20processes%20it.) · [a4](https://github.com/abdulahadh3148/abdulahadh3148/issues/new?title=README%20Chess%201788f993b4772e35%20a2a4&body=Submit%20this%20move%20for%20the%20shared%20chessboard%20on%20Abdul%E2%80%99s%20GitHub%20profile.%20The%20board%20updates%20after%20GitHub%20Actions%20processes%20it.)
 - **Pawn b2** · [b3](https://github.com/abdulahadh3148/abdulahadh3148/issues/new?title=README%20Chess%201788f993b4772e35%20b2b3&body=Submit%20this%20move%20for%20the%20shared%20chessboard%20on%20Abdul%E2%80%99s%20GitHub%20profile.%20The%20board%20updates%20after%20GitHub%20Actions%20processes%20it.) · [b4](https://github.com/abdulahadh3148/abdulahadh3148/issues/new?title=README%20Chess%201788f993b4772e35%20b2b4&body=Submit%20this%20move%20for%20the%20shared%20chessboard%20on%20Abdul%E2%80%99s%20GitHub%20profile.%20The%20board%20updates%20after%20GitHub%20Actions%20processes%20it.)
@@ -38,8 +37,6 @@ Choose a move, submit the prefilled GitHub issue, then refresh this profile afte
 - **Pawn h2** · [h3](https://github.com/abdulahadh3148/abdulahadh3148/issues/new?title=README%20Chess%201788f993b4772e35%20h2h3&body=Submit%20this%20move%20for%20the%20shared%20chessboard%20on%20Abdul%E2%80%99s%20GitHub%20profile.%20The%20board%20updates%20after%20GitHub%20Actions%20processes%20it.) · [h4](https://github.com/abdulahadh3148/abdulahadh3148/issues/new?title=README%20Chess%201788f993b4772e35%20h2h4&body=Submit%20this%20move%20for%20the%20shared%20chessboard%20on%20Abdul%E2%80%99s%20GitHub%20profile.%20The%20board%20updates%20after%20GitHub%20Actions%20processes%20it.)
 - **Knight b1** · [Na3](https://github.com/abdulahadh3148/abdulahadh3148/issues/new?title=README%20Chess%201788f993b4772e35%20b1a3&body=Submit%20this%20move%20for%20the%20shared%20chessboard%20on%20Abdul%E2%80%99s%20GitHub%20profile.%20The%20board%20updates%20after%20GitHub%20Actions%20processes%20it.) · [Nc3](https://github.com/abdulahadh3148/abdulahadh3148/issues/new?title=README%20Chess%201788f993b4772e35%20b1c3&body=Submit%20this%20move%20for%20the%20shared%20chessboard%20on%20Abdul%E2%80%99s%20GitHub%20profile.%20The%20board%20updates%20after%20GitHub%20Actions%20processes%20it.)
 - **Knight g1** · [Nf3](https://github.com/abdulahadh3148/abdulahadh3148/issues/new?title=README%20Chess%201788f993b4772e35%20g1f3&body=Submit%20this%20move%20for%20the%20shared%20chessboard%20on%20Abdul%E2%80%99s%20GitHub%20profile.%20The%20board%20updates%20after%20GitHub%20Actions%20processes%20it.) · [Nh3](https://github.com/abdulahadh3148/abdulahadh3148/issues/new?title=README%20Chess%201788f993b4772e35%20g1h3&body=Submit%20this%20move%20for%20the%20shared%20chessboard%20on%20Abdul%E2%80%99s%20GitHub%20profile.%20The%20board%20updates%20after%20GitHub%20Actions%20processes%20it.)
-
-</details>
 
 <!-- PROFILE-CHESS:END -->
 
