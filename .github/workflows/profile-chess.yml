@@ -1,0 +1,69 @@
+name: Profile chess
+
+on:
+  issues:
+    types: [opened]
+
+permissions: {}
+
+jobs:
+  move:
+    if: startsWith(github.event.issue.title, 'README Chess ')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      issues: write
+    env:
+      DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+      ISSUE_NUMBER: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Install the chess rules engine
+        run: npm ci --prefix chess --ignore-scripts --no-audit --no-fund
+      - name: Process and close the move request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+
+          for attempt in 1 2 3 4; do
+            git fetch origin "$DEFAULT_BRANCH"
+            git reset --hard FETCH_HEAD
+            result=$(node chess/game.mjs)
+
+            case "$result" in
+              applied)
+                git add README.md assets/profile-chess.svg chess/state.json
+                git commit -m "Play profile chess turn from issue #$ISSUE_NUMBER"
+                if git push origin "HEAD:refs/heads/$DEFAULT_BRANCH"; then
+                  message='Move recorded. Refresh the profile to see the updated board.'
+                  break
+                fi
+                sleep "$attempt"
+                ;;
+              already-applied)
+                message='This move was already recorded. Refresh the profile to see the board.'
+                break
+                ;;
+              stale)
+                message='The shared board has advanced. Refresh the profile and choose a move from the current position.'
+                break
+                ;;
+              illegal)
+                message='That move is unavailable in the current position. Choose one of the legal moves on the profile.'
+                break
+                ;;
+              ignored) exit 0 ;;
+              *) exit 1 ;;
+            esac
+          done
+
+          if [[ -z "${message:-}" ]]; then
+            echo 'The profile branch could not be updated.'
+            exit 1
+          fi
+          gh issue close "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --comment "$message"
