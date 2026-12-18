@@ -1,0 +1,8 @@
+{
+  "name": "profile-readme-chess",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "chess.js": "1.4.0"
+  }
+}

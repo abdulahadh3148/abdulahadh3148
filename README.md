@@ -7,10 +7,41 @@
   &nbsp;&nbsp; / &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/m-f-abdul-ahadh-1aa231396"><strong>💬 Let's connect ↗</strong></a>
   &nbsp;&nbsp; / &nbsp;&nbsp;
-  <a href="https://my-potfolio-2-0.vercel.app/arcade/index.html"><strong>🎮 Play the arcade ↗</strong></a>
+  <a href="#play-chess"><strong>♟️ Play chess</strong></a>
 </p>
 
 <p align="center"><sub>REAL-WORLD PROJECTS &nbsp; · &nbsp; THOUGHTFUL INTERFACES &nbsp; · &nbsp; CONTINUOUS LEARNING</sub></p>
+
+---
+
+<!-- PROFILE-CHESS:START -->
+### Play chess
+
+Play a full game as White. Everyone shares the same board, and the computer plays Black.
+
+<img src="./assets/profile-chess.svg?v=1788f993b4772e35" width="440" alt="Chessboard. White to move. Starting position" />
+
+**White to move** · Opening position
+
+Choose a move, submit the prefilled GitHub issue, then refresh this profile after the computer replies.
+
+<details open>
+<summary><strong>Choose a legal move</strong></summary>
+
+- **Pawn a2** · [a3](https://github.com/abdulahadh3148/abdulahadh3148/issues/new?title=README%20Chess%201788f993b4772e35%20a2a3&body=Submit%20this%20move%20for%20the%20shared%20chessboard%20on%20Abdul%E2%80%99s%20GitHub%20profile.%20The%20board%20updates%20after%20GitHub%20Actions%20processes%20it.) · [a4](https://github.com/abdulahadh3148/abdulahadh3148/issues/new?title=README%20Chess%201788f993b4772e35%20a2a4&body=Submit%20this%20move%20for%20the%20shared%20chessboard%20on%20Abdul%E2%80%99s%20GitHub%20profile.%20The%20board%20updates%20after%20GitHub%20Actions%20processes%20it.)
+- **Pawn b2** · [b3](https://github.com/abdulahadh3148/abdulahadh3148/issues/new?title=README%20Chess%201788f993b4772e35%20b2b3&body=Submit%20this%20move%20for%20the%20shared%20chessboard%20on%20Abdul%E2%80%99s%20GitHub%20profile.%20The%20board%20updates%20after%20GitHub%20Actions%20processes%20it.) · [b4](https://github.com/abdulahadh3148/abdulahadh3148/issues/new?title=README%20Chess%201788f993b4772e35%20b2b4&body=Submit%20this%20move%20for%20the%20shared%20chessboard%20on%20Abdul%E2%80%99s%20GitHub%20profile.%20The%20board%20updates%20after%20GitHub%20Actions%20processes%20it.)
+- **Pawn c2** · [c3](https://github.com/abdulahadh3148/abdulahadh3148/issues/new?title=README%20Chess%201788f993b4772e35%20c2c3&body=Submit%20this%20move%20for%20the%20shared%20chessboard%20on%20Abdul%E2%80%99s%20GitHub%20profile.%20The%20board%20updates%20after%20GitHub%20Actions%20processes%20it.) · [c4](https://github.com/abdulahadh3148/abdulahadh3148/issues/new?title=README%20Chess%201788f993b4772e35%20c2c4&body=Submit%20this%20move%20for%20the%20shared%20chessboard%20on%20Abdul%E2%80%99s%20GitHub%20profile.%20The%20board%20updates%20after%20GitHub%20Actions%20processes%20it.)
+- **Pawn d2** · [d3](https://github.com/abdulahadh3148/abdulahadh3148/issues/new?title=README%20Chess%201788f993b4772e35%20d2d3&body=Submit%20this%20move%20for%20the%20shared%20chessboard%20on%20Abdul%E2%80%99s%20GitHub%20profile.%20The%20board%20updates%20after%20GitHub%20Actions%20processes%20it.) · [d4](https://github.com/abdulahadh3148/abdulahadh3148/issues/new?title=README%20Chess%201788f993b4772e35%20d2d4&body=Submit%20this%20move%20for%20the%20shared%20chessboard%20on%20Abdul%E2%80%99s%20GitHub%20profile.%20The%20board%20updates%20after%20GitHub%20Actions%20processes%20it.)
+- **Pawn e2** · [e3](https://github.com/abdulahadh3148/abdulahadh3148/issues/new?title=README%20Chess%201788f993b4772e35%20e2e3&body=Submit%20this%20move%20for%20the%20shared%20chessboard%20on%20Abdul%E2%80%99s%20GitHub%20profile.%20The%20board%20updates%20after%20GitHub%20Actions%20processes%20it.) · [e4](https://github.com/abdulahadh3148/abdulahadh3148/issues/new?title=README%20Chess%201788f993b4772e35%20e2e4&body=Submit%20this%20move%20for%20the%20shared%20chessboard%20on%20Abdul%E2%80%99s%20GitHub%20profile.%20The%20board%20updates%20after%20GitHub%20Actions%20processes%20it.)
+- **Pawn f2** · [f3](https://github.com/abdulahadh3148/abdulahadh3148/issues/new?title=README%20Chess%201788f993b4772e35%20f2f3&body=Submit%20this%20move%20for%20the%20shared%20chessboard%20on%20Abdul%E2%80%99s%20GitHub%20profile.%20The%20board%20updates%20after%20GitHub%20Actions%20processes%20it.) · [f4](https://github.com/abdulahadh3148/abdulahadh3148/issues/new?title=README%20Chess%201788f993b4772e35%20f2f4&body=Submit%20this%20move%20for%20the%20shared%20chessboard%20on%20Abdul%E2%80%99s%20GitHub%20profile.%20The%20board%20updates%20after%20GitHub%20Actions%20processes%20it.)
+- **Pawn g2** · [g3](https://github.com/abdulahadh3148/abdulahadh3148/issues/new?title=README%20Chess%201788f993b4772e35%20g2g3&body=Submit%20this%20move%20for%20the%20shared%20chessboard%20on%20Abdul%E2%80%99s%20GitHub%20profile.%20The%20board%20updates%20after%20GitHub%20Actions%20processes%20it.) · [g4](https://github.com/abdulahadh3148/abdulahadh3148/issues/new?title=README%20Chess%201788f993b4772e35%20g2g4&body=Submit%20this%20move%20for%20the%20shared%20chessboard%20on%20Abdul%E2%80%99s%20GitHub%20profile.%20The%20board%20updates%20after%20GitHub%20Actions%20processes%20it.)
+- **Pawn h2** · [h3](https://github.com/abdulahadh3148/abdulahadh3148/issues/new?title=README%20Chess%201788f993b4772e35%20h2h3&body=Submit%20this%20move%20for%20the%20shared%20chessboard%20on%20Abdul%E2%80%99s%20GitHub%20profile.%20The%20board%20updates%20after%20GitHub%20Actions%20processes%20it.) · [h4](https://github.com/abdulahadh3148/abdulahadh3148/issues/new?title=README%20Chess%201788f993b4772e35%20h2h4&body=Submit%20this%20move%20for%20the%20shared%20chessboard%20on%20Abdul%E2%80%99s%20GitHub%20profile.%20The%20board%20updates%20after%20GitHub%20Actions%20processes%20it.)
+- **Knight b1** · [Na3](https://github.com/abdulahadh3148/abdulahadh3148/issues/new?title=README%20Chess%201788f993b4772e35%20b1a3&body=Submit%20this%20move%20for%20the%20shared%20chessboard%20on%20Abdul%E2%80%99s%20GitHub%20profile.%20The%20board%20updates%20after%20GitHub%20Actions%20processes%20it.) · [Nc3](https://github.com/abdulahadh3148/abdulahadh3148/issues/new?title=README%20Chess%201788f993b4772e35%20b1c3&body=Submit%20this%20move%20for%20the%20shared%20chessboard%20on%20Abdul%E2%80%99s%20GitHub%20profile.%20The%20board%20updates%20after%20GitHub%20Actions%20processes%20it.)
+- **Knight g1** · [Nf3](https://github.com/abdulahadh3148/abdulahadh3148/issues/new?title=README%20Chess%201788f993b4772e35%20g1f3&body=Submit%20this%20move%20for%20the%20shared%20chessboard%20on%20Abdul%E2%80%99s%20GitHub%20profile.%20The%20board%20updates%20after%20GitHub%20Actions%20processes%20it.) · [Nh3](https://github.com/abdulahadh3148/abdulahadh3148/issues/new?title=README%20Chess%201788f993b4772e35%20g1h3&body=Submit%20this%20move%20for%20the%20shared%20chessboard%20on%20Abdul%E2%80%99s%20GitHub%20profile.%20The%20board%20updates%20after%20GitHub%20Actions%20processes%20it.)
+
+</details>
+
+<!-- PROFILE-CHESS:END -->
 
 ---
 
@@ -86,17 +117,7 @@ I build software for everyday work, from checkout at my own juice bar to online 
 </tr>
 </table>
 
-### 04 / Developer arcade
-
-| Game | Challenge | Play |
-| :--- | :--- | :--- |
-| ♟️ Chess Puzzles | Find checkmate in one move across three boards. Hints are available. | [Solve a puzzle ↗](https://my-potfolio-2-0.vercel.app/arcade/index.html?game=chess) |
-| 🧠 Memory Match | Find six matching pairs in the fewest turns. | [Match the cards ↗](https://my-potfolio-2-0.vercel.app/arcade/index.html?game=memory) |
-| ⚡ Reaction Time | Respond to the signal and try to beat your best time. | [Test your reflexes ↗](https://my-potfolio-2-0.vercel.app/arcade/index.html?game=reaction) |
-
-The arcade opens in your browser. Memory and reaction records are saved on that device.
-
-### 05 / My contribution landscape
+### 04 / My contribution landscape
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
