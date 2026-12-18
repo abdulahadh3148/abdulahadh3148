@@ -6,6 +6,8 @@
   <a href="https://my-potfolio-2-0.vercel.app/"><strong>🌐 Explore my portfolio ↗</strong></a>
   &nbsp;&nbsp; / &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/m-f-abdul-ahadh-1aa231396"><strong>💬 Let's connect ↗</strong></a>
+  &nbsp;&nbsp; / &nbsp;&nbsp;
+  <a href="https://my-potfolio-2-0.vercel.app/arcade/index.html"><strong>🎮 Play the arcade ↗</strong></a>
 </p>
 
 <p align="center"><sub>REAL-WORLD PROJECTS &nbsp; · &nbsp; THOUGHTFUL INTERFACES &nbsp; · &nbsp; CONTINUOUS LEARNING</sub></p>
@@ -16,7 +18,7 @@
 
 I'm **Abdul**, a developer from Sri Lanka with hands-on experience building web applications using **React, JavaScript, Node.js, Express, Firebase, PHP and MySQL**.
 
-I enjoy connecting clean interfaces with useful functionality — from student management and booking flows to community platforms.
+I build software for everyday work, from checkout at my own juice bar to online bookings for a driving school. During my industrial training, I worked on attendance tracking, audit logging, and automated tests for the Vista College Management System.
 
 - **Building:** 5ROSE Cool Spot POS and the current Eranga Driving School platform.
 - **Planning:** Gen Z Digital Solutions, a software solutions business for local businesses.
@@ -84,7 +86,17 @@ I enjoy connecting clean interfaces with useful functionality — from student m
 </tr>
 </table>
 
-### 04 / My contribution landscape
+### 04 / Developer arcade
+
+| Game | Challenge | Play |
+| :--- | :--- | :--- |
+| ♟️ Chess Puzzles | Find checkmate in one move across three boards. Hints are available. | [Solve a puzzle ↗](https://my-potfolio-2-0.vercel.app/arcade/index.html?game=chess) |
+| 🧠 Memory Match | Find six matching pairs in the fewest turns. | [Match the cards ↗](https://my-potfolio-2-0.vercel.app/arcade/index.html?game=memory) |
+| ⚡ Reaction Time | Respond to the signal and try to beat your best time. | [Test your reflexes ↗](https://my-potfolio-2-0.vercel.app/arcade/index.html?game=reaction) |
+
+The arcade opens in your browser. Memory and reaction records are saved on that device.
+
+### 05 / My contribution landscape
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
