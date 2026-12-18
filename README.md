@@ -18,7 +18,8 @@ I'm **Abdul**, a developer from Sri Lanka with hands-on experience building web 
 
 I enjoy connecting clean interfaces with useful functionality — from student management and booking flows to community platforms.
 
-- **Building:** the Eranga Driving School Digital Management Platform.
+- **Building:** 5ROSE Cool Spot POS and the current Eranga Driving School platform.
+- **Planning:** Gen Z Digital Solutions, a software solutions business for local businesses.
 - **Interested in:** full-stack development, responsive interfaces and solving practical problems.
 - **Open to:** Intern Software Engineer opportunities and six-month industrial training.
 
@@ -32,7 +33,8 @@ I enjoy connecting clean interfaces with useful functionality — from student m
 | Frontend | Backend | Data |
 | :--- | :--- | :--- |
 | React · JavaScript | Node.js · Express | Firebase · Firestore |
-| HTML · CSS | PHP | MySQL |
+| HTML · CSS · Tailwind CSS | PHP · Laravel · Blade | MySQL · SQLite |
+| Vite | | PostgreSQL · Prisma |
 
 </details>
 
@@ -40,12 +42,21 @@ I enjoy connecting clean interfaces with useful functionality — from student m
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/abdulahadh3148/5rose-feedback-saas"><img src="./assets/5rose-pos.png" width="100%" alt="5ROSE Cool Spot POS and customer feedback project cover" /></a>
+<h3>5ROSE Cool Spot POS &amp; Customer Feedback</h3>
+<p>Built for a juice bar in Kurunegala. The admin dashboard brings together checkout and receipts, product and category management, order tracking, feedback moderation, and daily sales summaries so staff can run the counter and review the day's sales in one place.</p>
+<p><code>PHP</code> <code>Laravel 13</code> <code>Blade</code> <code>Tailwind CSS 4</code> <code>Vite</code> <code>SQLite</code></p>
+<a href="https://github.com/abdulahadh3148/5rose-feedback-saas"><strong>Explore the project →</strong></a>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
-<a href="https://github.com/abdulahadh3148/Eranga-Driving-School-Management-Platform"><img src="./assets/eranga.svg" width="100%" alt="01 / Eranga Driving School" /></a>
+<a href="https://github.com/abdulahadh3148/ErangaDrivingNew"><img src="./assets/eranga.svg" width="100%" alt="01 / Eranga Driving School" /></a>
 <h3>Eranga Driving School</h3>
-<p>A digital platform connecting learners, instructors and administrators, with scheduling, progress tracking, payments and mock theory tests.</p>
-<p><code>React</code> <code>Node.js</code> <code>Firebase</code></p>
-<a href="https://github.com/abdulahadh3148/Eranga-Driving-School-Management-Platform"><strong>Explore the project →</strong></a>
+<p>Learners can browse courses and prices, request lessons online, and reach the school on WhatsApp. Staff can manage course pricing, booking requests, offers, gallery images, and website content from the admin dashboard.</p>
+<p><code>React</code> <code>Node.js</code> <code>Express</code> <code>PostgreSQL</code> <code>Prisma</code> <code>Tailwind CSS</code> <code>Vite</code></p>
+<a href="https://github.com/abdulahadh3148/ErangaDrivingNew"><strong>Explore the project →</strong></a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/abdulahadh3148/Sparkle-Salon"><img src="./assets/sparkle.svg" width="100%" alt="02 / Sparkle Salon" /></a>
